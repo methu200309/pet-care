@@ -171,5 +171,8 @@ body{
     font-size:12px;
     padding:8px;
 }
+.login-image{
+    background-image: cover;
+}
 
 
