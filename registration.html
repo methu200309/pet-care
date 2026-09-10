@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+          <script type="module"
+    src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js">
+</script>
+
+<script nomodule
+    src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js">
+</script>
+</head>
+<body class="registration-page">
+    <header class="header">
+        <div class="logo">
+            <span>PET CARE</span>
+            
+        </div>
+        <nav class="navbar">
+            <a href="home.html">HOME</a>
+            <a href="service.html">SERVICES</a>
+            <a href="About.html">ABOUT</a>
+            <a href="reviews.html">REVIEWS</a>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="account">
+            <h2>Create Account</h2>
+        </div>
+        <form class="form" id="form">
+            <div class="form-control">
+                <label>Username</label>
+                <input type="text" id="username">
+                <i class="icon"><ion-icon name="checkmark-circle"></ion-icon></i>
+                <small>Error message</small>
+            </div>
+            <div class="form-control">
+            <label>Email</label>
+            <input type="email" id="email">
+            <i class="icon"><ion-icon name="shield-checkmark"></ion-icon></ion-icon></i>
+            <small>Error message</small>
+            </div>
+            <div class="form-control">
+             <label>Password</label>
+             <input type="password" id="password">
+    
+             <i class="icon" onclick="togglePassword()">
+            <ion-icon name="eye-outline" id="eyeIcon"></ion-icon>
+            </i>
+             <small>Error message</small>
+            </div>
+            <div class="form-control">
+            <label>Re-enter Password</label>
+            <input type="password" id="password2">
+    
+            <i class="icon" onclick="togglePassword2()">
+             <ion-icon name="eye-outline" id="eyeIcon2"></ion-icon>
+            </i>
+    
+            <small>Error message</small>
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
