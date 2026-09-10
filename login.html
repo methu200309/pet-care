@@ -5,8 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login page</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body class="login-page">
+    <header class="header">
+        <div class="logo">
+            <span>PET CARE</span>
+        </div>
+        <nav class="navbar">
+            <a href="home.html">HOME</a>
+            <a href="service.html">SERVICES</a>
+            <a href="About.html">ABOUT</a>
+            <a href="reviews.html">REVIEWS</a>
+        </nav>
+    </header>
     <div class="wrapper">
         <span class="icon-close"><ion-icon name="close"></ion-icon></span>
         <div class="form-box login">
@@ -19,7 +32,7 @@
                 </div>
                 <div class="input-box">
                     <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
-                    <input class="password" required>
+                    <input type="password" class="password" required>
                     <label>Password</label>
                 </div>
                 <div class="remember-forgot">
@@ -28,7 +41,7 @@
                 </div>
                 <button type="submit" class="btn">Login</button>
                 <div class="login-register">
-                    <p>Don't have an account?<a href="#"class="register-link">Register</a></p>
+                    <p>Don't have an account?<a href="#"class="register-link"> Register</a></p>
                 </div>
             </form>
         </div>
@@ -36,5 +49,8 @@
     <script src="script.js"></script>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+
+            
 </body>
 </html>

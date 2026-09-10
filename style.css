@@ -155,7 +155,7 @@
     border-radius:50%;
     margin-bottom:8px;
 }
-.mao-column{
+.map-column{
     flex:1.2;
 }
 .map-column iframe{
@@ -172,24 +172,25 @@
     padding:8px;
 }
 .login-page{
-    width:500;
-    display:flex;
+    
+   
     min-height:100vh;
     background-image:url("18.jpg");
     background-size:cover;
     background-position:center;
-    align-items:center;
-    justify-content:center;
+    background-repeat:no-repeat;
+    color:black;
 }
-.wrapper{
+.login-page .wrapper{
+    margin: 70px auto;
     position:relative;
     width:400px;
     height:450px;
     background:transparent;
-    border:2px solid rgba(255,255,255,0.5);
+    border:2px solid rgba(10, 134, 111, 0.5);
     border-radius:20px;
     backdrop-filter:blur(20px);
-    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    box-shadow: 0 0 30px rgba(10, 134, 111, 0.5);
     display:flex;
     justify-content:center;
     align-items:center;
@@ -204,7 +205,7 @@
     right:0;
     width:45px;
     height: 45px;
-    background: #b10ed2;
+    background: #0ed2cf;
     font-size:12px;
     color:#fff;
     display: flex;
@@ -216,14 +217,14 @@
 }
 .form-box h2{
     font-size:35px;
-    color:#162938;
+    color:#0ed2cf;
     text-align:center;
 }
 .input-box{
     position:relative;
     width:100%;
     height: 50px;
-    border-bottom:2px solid #162938;
+    border-bottom:2px solid #0ed2cf;
     margin: 30px 0;
 
 }
@@ -233,7 +234,7 @@
     left:5px;
     transform:translateY(-50%);
     font-size:15px;
-    color:#162938;
+    color:#0ed2cf;
     font-weight:500;
     pointer-events:none;
     transition: 0.5;
@@ -263,24 +264,24 @@
     position:absolute;
     right:8px;
     font-size:12px;
-    color:#162938;
+    color:#0ed2cf;
     line-height:58px;
 }
 .remember-forgot{
     font-size:15px;
-    color:#162938;
+    color:#0ed2cf;
     font-weight:500;
-    margin:-15px o 15px;
+    margin:-15px 0 15px;
     display:flex;
     justify-content: space-between;
 
 }
 .remember-forgot label input{
-    accent-color: #162938;
+    accent-color: #0ed2cf;
     margin-right: 3px;
 }
 .remember-forgot a{
-    color:#162938;
+    color:#0ed2cf;
     text-decoration: none;
 
 }
@@ -290,7 +291,7 @@
 .btn{
     width:100%;
     height:45px;
-    background: #162938;
+    background: #0ed2cf;
     border:none;
     outline:none;
     border-radius: 6px;
@@ -298,16 +299,17 @@
     font-size:15px;
     color:#fff;
     font-weight:500;
+    margin-top: 15px;
 }
 .login-register{
-    font-size:12px;
-    color:#162938;
+    font-size:15px;
+    color:#0ed2cf;
     text-align:center;
     font-weight:500;
     margin: 25px 0 10px;
 }
 .login-register p a{
-    color:#162938;
+    color:#0ed2cf;
     text-decoration:none;
     font-weight:600;
 
@@ -315,7 +317,95 @@
 .login-register p a:hover{
     text-decoration:underline;
 }
+@media (max-width: 600px) {
+    .home-page .header {
+        height: auto;
+        flex-direction: column;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+    .home-page .logo span {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+    .home-page .navbar {
+        gap: 12px;
+         flex-wrap: wrap;
+        justify-content: center;
+    }
+    .home-page .navbar a {
+        font-size: 11px;
+    }
+    .home-page .hero {
+        min-height: 600px;
+        padding: 20px 10px;
+    }
+    .home-page .hero-content {
+        width: 95%;
+         padding: 35px 20px;
+    }
+    .home-page .hero-content h1 {
+        font-size: 19px;
+    }
+    .home-page .small-line {
+        width: 100%;
+    }
+    .home-page .hero-content p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .home-page .get-started {
+        font-size: 13px;
+        padding: 7px 35px;
+    }
+    .home-page .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+         padding: 25px 20px;
+    }
+    .home-page .footer-column,
+    .home-page .footer-logo {
+        width: 100%;
+        text-align: center;
+    }
+    .home-page .footer-column p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .home-page .map-column iframe {
+        width: 90%;
+        height: 180px;
+    }
 
+}
+@media (max-width: 500px) {
+    .login-page .header {
+        height: auto;
+        padding: 15px 10px;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .login-page .logo span {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+    .login-page .navbar {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .login-page .navbar a {
+        font-size: 11px;
+    }
+     .login-page .wrapper {
+        width: 90%;
+        height: auto;
+        min-height: 450px;
+        margin: 40px auto;
+    }
+    .login-page .wrapper .form-box {
+        padding: 30px 25px;
+    }
 
-
-
+}
