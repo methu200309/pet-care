@@ -512,7 +512,7 @@
 .form-control .error-icon{
     color:#d9534f;
 }
-.form control small{
+.form-control small{
     visibility:hidden;
     position:absolute;
     bottom:0;
