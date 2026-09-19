@@ -659,3 +659,49 @@
         font-size: 14px;
     }
 }
+.hostel-page{
+    min-height:100vh;
+    background-image:url("21.jpg");
+    background-size:cover;
+    background-position:center;
+}
+.hostel{
+    min-height:600px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.hostel-form{
+    width:400px;
+    padding:30px;
+    background: rgba(255,255,255,0.85);
+    border:2px solid green;
+    border-radius:20px;
+}
+.hostel-form h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+.hostel-form label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+.hostel-form input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    box-sizing:border-box;
+}
+.hostel-form button{
+    display:block;
+    margin:25px auto 0;
+    padding:10px 25px;
+    background:white;
+    border:2px solid red;
+    cursor:pointer; 
+}
+.hostel-form button:hover{
+    background: red;
+    color:white;
+}
