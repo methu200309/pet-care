@@ -549,3 +549,55 @@
         font-size:24px;
     }
 }
+.service-page{
+    background:white;
+}
+.services{
+    padding:40px;
+    text-align:center;
+}
+.services h1{
+    margin-bottom:30px;
+
+}
+.service-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+    max-width:1000px;
+    margin:0 auto;
+    padding: 20px;
+    
+
+}
+.service-box{
+    padding:25px;
+    border:1px solid #ddd;
+    background:white;
+    text-align:center;
+    
+}
+.service-icon{
+    width:70px;
+    height:70px;
+    border:3px solid yellow;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:15px;
+}
+.service-icon i{
+    font-size:35px;
+}
+.more-btn{
+    display:inline-block;
+    background:#ffd000;
+    color:black;
+    text-decoration:none;
+    padding:8px 40px;
+    border-radius:20px;
+    margin-top:15px;
+}
+.more-btn:hover{
+    background:#e6b900;
+}
