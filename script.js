@@ -18,7 +18,7 @@ form.addEventListener("submit", function(event){
         return;
     }
     if(password.length<8){
-        alert("Password must contain at least 6 characters");
+        alert("Password must contain at least 8 characters");
         return;
     }
     if(password !== password2){
@@ -39,5 +39,52 @@ function togglePassword(){
         eyeIcon.setAttribute("name","eye-outline");
     }
 }
+function togglePassword2(){
+    let password2 = document.getElementById("password2");
+    let eyeIcon2 = document.getElementById("eyeIcon");
+
+    if(password2.type === "password"){
+        password2.type = "text";
+        eyeIcon2.setAttribute("name" ,"eye-off-outline");
+    }
+    else{
+        password2.type="password";
+        eyeIcon2.setAttribute("name",eye-outline);
+    }
+}
+let loginForm= document.getElementById("loginForm");
+
+loginForm.addEventListener("submit", function(event){
+    event.preventDefault();
+
+    let email= document.getElementById("loginEmail").value;
+    let password= document.getElementById("loginPassword").value;
+    let remember= document.getElementById("rememberMe").checked;
+
+    if(email ===  ""|| password === ""){
+        alert("Please nter email and password");
+        return;
+    }
+    if(password.length<8){
+        alert("Password must contain at least 8 characters");
+        return;
+    }
+    alert("Login successful!");
+
+    if(remember){
+        localStorage.setItem("savedEmail",email);
+        alert("Login successful! Email saved.");
+    }
+    else{
+        localStorage.removeItem("savedEmail");
+        alert("Login successful!");
+    }
+
+    window.location.href ="service.html";
+
+}
+);
+
+
 
 
