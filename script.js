@@ -1,5 +1,6 @@
 
 let form = document.getElementById("form");
+if(form){
 form.addEventListener("submit", function(event){
     event.preventDefault();
 
@@ -29,6 +30,7 @@ form.addEventListener("submit", function(event){
     window.location.href="service.html";
 }
 );
+}
 
 function togglePassword(){
     let password = document.getElementById("password");
@@ -38,10 +40,15 @@ function togglePassword(){
         password.type="text";
         eyeIcon.setAttribute("name","eye-outline");
     }
+
+    else{
+    password.type="password";
+    eyeIcon.setAttribute("name","eye-outline");
+    }
 }
 function togglePassword2(){
     let password2 = document.getElementById("password2");
-    let eyeIcon2 = document.getElementById("eyeIcon");
+    let eyeIcon2 = document.getElementById("eyeIcon2");
 
     if(password2.type === "password"){
         password2.type = "text";
@@ -54,12 +61,14 @@ function togglePassword2(){
 }
 let loginForm= document.getElementById("loginForm");
 
+if(loginForm){
+
 loginForm.addEventListener("submit", function(event){
     event.preventDefault();
 
     let email= document.getElementById("loginEmail").value;
     let password= document.getElementById("loginPassword").value;
-    let remember= document.getElementById("rememberMe").checked;
+   
 
     if(email ===  ""|| password === ""){
         alert("Please nter email and password");
@@ -71,19 +80,12 @@ loginForm.addEventListener("submit", function(event){
     }
     alert("Login successful!");
 
-    if(remember){
-        localStorage.setItem("savedEmail",email);
-        alert("Login successful! Email saved.");
-    }
-    else{
-        localStorage.removeItem("savedEmail");
-        alert("Login successful!");
-    }
-
     window.location.href ="service.html";
 
 }
 );
+}
+
 
 
 
