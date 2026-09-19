@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="hostel-page">
+    <header class="header">
+        <div class="logo">
+            <span>PET CARE</span>
+        </div>
+        
+        <nav class="navbar">
+            <a href="home.html">HOME</a>
+            <a href="service.html">SERVICES</a>
+            <a href="About.html">ABOUT</a>
+            <a href="reviews.html">REVIEWS</a>
+        </nav>
+        
+    </header>
+    <section class="hostel">
+        <div class="hostel-form">
+            <h1>Dog Hostel</h1>
+            <form id="hostelForm">
+                <label>Check In Date</label>
+                <input type="date" required>
+                <label>Check Out Date</label>
+                <input type="date" required>
+                <label>Dogs</label>
+                <input type="number"
+                min="0"
+                required>
+                <label>Pups</label>
+                <input type="number"
+                min="0"
+                required>
+                <label>Beds</label>
+                <input type="number" min="0" required>
+                <button type="submit">BOOK NOW</button>
+
+            </form>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

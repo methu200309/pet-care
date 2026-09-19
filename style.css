@@ -601,3 +601,61 @@
 .more-btn:hover{
     background:#e6b900;
 }
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+    .services {
+        padding: 30px 15px;
+    }
+    .service-box {
+        padding: 20px;
+    }
+    .service-icon {
+        width: 60px;
+        height: 60px;
+    }
+    .service-icon i {
+        font-size: 30px;
+    }
+    .more-btn {
+        padding: 8px 35px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .services {
+        padding: 20px 10px;
+    }
+    .services h1 {
+        font-size: 24px;
+    }
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .service-box {
+        padding: 15px;
+    }
+    .service-box h2 {
+        font-size: 18px;
+    }
+    .service-box p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .service-icon {
+        width: 55px;
+        height: 55px;
+    }
+    .service-icon i {
+        font-size: 25px;
+    }
+    .more-btn {
+        padding: 7px 30px;
+        font-size: 14px;
+    }
+}
