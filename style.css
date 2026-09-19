@@ -705,3 +705,103 @@
     background: red;
     color:white;
 }
+@media (max-width: 768px) {
+
+    .hostel {
+        min-height: 550px;
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+    .hostel-form {
+        width: 80%;
+        max-width: 400px;
+        padding: 25px;
+    }
+    .hostel-form h1 {
+        font-size: 26px;
+    }
+    .hostel-form input {
+        padding: 9px;
+    }
+    .hostel-form button {
+        padding: 9px 25px;
+    }
+    .footer {
+        flex-wrap: wrap;
+
+        gap: 25px;
+
+        padding: 30px 20px;
+    }
+
+    .footer-logo,
+    .footer-column {
+        width: 45%;
+    }
+    .map-column iframe {
+        width: 100%;
+        height: 180px;
+    }
+
+}
+@media (max-width: 480px) {
+
+    .hostel {
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .hostel-form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .hostel-form h1 {
+        font-size: 22px;
+    }
+
+    .hostel-form label {
+        font-size: 14px;
+    }
+    .hostel-form input {
+        width: 100%;
+        padding: 8px;
+        font-size: 14px;
+    }
+    .hostel-form button {
+        padding: 8px 20px;
+        font-size: 13px;
+    }
+.footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+    .footer-logo,
+    .footer-column {
+        width: 100%;
+    }
+    .footer-logo img {
+        max-width: 100px;
+    }
+    .footer-column p {
+        font-size: 13px;
+    }
+    .footer-column a {
+        font-size: 14px;
+    }
+    .map-column iframe {
+        width: 100%;
+        height: 200px;
+    }
+    .copyright {
+        font-size: 11px;
+        text-align: center;
+        padding: 10px;
+    }
+
+}
