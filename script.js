@@ -85,6 +85,14 @@ loginForm.addEventListener("submit", function(event){
 }
 );
 }
+let buttons = document.querySelectorAll(".about-buttons a");
+
+buttons.forEach(function(button){
+    button.addEventListner("click",function(){
+        console.log("About page button clicked");
+
+    });
+});
 
 
 
