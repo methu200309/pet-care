@@ -106,6 +106,39 @@ reviewCards.forEach(function(card){
     });
 });
 
+let contactForm= document.getElementById("contactForm");
+if(contactForm){
+    contactForm.addEventLIstner("submit",function(event){
+        event.preventDefault();
+
+        let name=document.getElementById("contactName").value.trim();
+        let subject=document.getElementById("subject").value.trim();
+        let phone=document.getElementById("phone").value.trim();
+        let email=document.getElementById("contactEmail").value.trim();
+        let message=document.getElementById("message").value.trim();
+
+        if(name===""){
+            alert("please enter your name");
+            return;
+        }
+        if(subject===""){
+            alert("Please enter the subject");
+            return;
+        }
+        if(phone===""){
+            alert("Please enter your phone number");
+            return;
+        }
+        if (message === "") {
+            alert("Please enter your message");
+            return;
+        }
+        alert("Message submitted successfully!");
+        contactForm.reset();
+    
+    }
+);
+}
 
 
 
