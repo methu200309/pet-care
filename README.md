@@ -102,7 +102,6 @@ It also includes Login and Registration pages with basic JavaScript validation.
 
 Pet-Care::
 1) home.html
-   
 2)service.html
 3) about.html
 4) reviews.html
