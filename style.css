@@ -892,3 +892,97 @@
 .social-icons a:nth-child(4){
     background: #25d366;
 }
+@media (max-width: 500px) {
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .logo span {
+        font-size: 20px;
+    }
+    .about-content {
+        padding: 30px 20px;
+    }
+}
+.reviews-section{
+    background:#8b8b8b;
+    min-height:650px;
+    padding:55px 6%;
+
+}
+.reviews-container h1{
+    color:#f5df32;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+.review-line{
+    width:120px;
+    height:3px;
+    background: white;
+    margin:5px 0 20px;
+}
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+
+}
+.review-card{
+    background: white;
+    min-height:390px;
+    padding:35px 30px 25px;
+    text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+.review-card h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:17px;
+    margin-bottom:18px;
+}
+.review-card p{
+    color:#777;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:12px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.review-card img{
+    width:85px;
+    height:85px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:12px;
+}
+.review-card h3{
+    font-size:10px;
+    font-weight:normal;
+    color:#555;
+}
+.review-card{
+    transition:0.3s;
+
+}
+.review-card:hover{
+    transform:translateY(-5px);
+}
+@media (max-width: 650px) {
+
+    .header {
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    .navbar {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .reviews {
+        grid-template-columns: 1fr;
+    }
+    .reviews-section {
+        padding: 40px 20px;
+    }
+}
