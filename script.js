@@ -93,6 +93,18 @@ buttons.forEach(function(button){
 
     });
 });
+let reviewCards = document.querySelectorAll(".review-card");
+reviewCards.forEach(function(card){
+    card.addEventListner("click",function(){
+        card.style.transform="scale(1.02)";
+
+        setTimeout(function(){
+            card.style.transform= "scale(1)";
+
+        }, 200);
+
+    });
+});
 
 
 
