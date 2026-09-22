@@ -108,7 +108,7 @@ reviewCards.forEach(function(card){
 
 let contactForm= document.getElementById("contactForm");
 if(contactForm){
-    contactForm.addEventLIstner("submit",function(event){
+    contactForm.addEventListner("submit",function(event){
         event.preventDefault();
 
         let name=document.getElementById("contactName").value.trim();
