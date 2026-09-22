@@ -837,7 +837,7 @@
 
 }
 .about-content p{
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.8;
     color: #555;
     max-width: 450px;
@@ -856,7 +856,8 @@
     border:1px solid #777;
     color:#333;
     text-decoration:none;
-    font-size:10px;
+    font-size:15px;
+    font-weight: bold;
 
 }
 .about-buttons a:hover{
@@ -886,7 +887,7 @@
     background: #e1306c;
 }
 .social-icons a:nth-child(3){
-    background: #ff0000;
+    background: #1bd456;
 }
 .social-icons a:nth-child(4){
     background: #25d366;
